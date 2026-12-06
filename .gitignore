@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+.env
+.env.*
+!.env.example
+
+amplify_outputs.json
+.amplify/
+tsconfig.tsbuildinfo
+package-lock.backup.json

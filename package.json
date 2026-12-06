@@ -1,0 +1,43 @@
+{
+  "name": "zwaste",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "typecheck:amplify": "tsc -p tsconfig.amplify.json",
+    "typecheck:all": "tsc -b && tsc -p tsconfig.amplify.json"
+  },
+  "dependencies": {
+    "aws-amplify": "^6.22.2",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.25.1",
+    "@aws-amplify/backend-cli": "^1.10.1",
+    "@aws-sdk/client-dynamodb": "^3.1185.0",
+    "@aws-sdk/client-s3": "^3.1185.0",
+    "@aws-sdk/lib-dynamodb": "^3.1185.0",
+    "@aws-sdk/s3-presigned-post": "^3.1185.0",
+    "@aws-sdk/s3-request-presigner": "^3.1185.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/aws-lambda": "^8.10.164",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "aws-cdk-lib": "^2.278.0",
+    "constructs": "^10.8.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.0",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

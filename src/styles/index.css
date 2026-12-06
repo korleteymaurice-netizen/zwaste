@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Design tokens from the zwaste brand spec. */
+@theme {
+  --color-forest: #174b3a;
+  --color-forest-deep: #113628;
+  --color-ivory: #f3f1e9;
+  --color-amber: #d6a45c;
+  --color-amber-ink: #7a5514;
+  --color-charcoal: #303b34;
+  --color-muted-green: #e6ecE7;
+  --color-border: #dfe3dc;
+  --color-paper: #ffffff;
+  --color-muted-text: #5b655f;
+  --color-danger: #9b2c2c;
+  --color-warning: #8a5a00;
+
+  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-card: 0 1px 2px rgb(48 59 52 / 0.06), 0 4px 16px rgb(48 59 52 / 0.04);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ivory text-charcoal font-sans antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif font-normal text-forest leading-tight;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-amber;
+  }
+}
